@@ -63,3 +63,19 @@ document.addEventListener("keydown", (event) => {
     closeEnvelope();
   }
 });
+
+const polkaRain = document.getElementById("polkaRain");
+
+for (let i = 0; i < 35; i++) {
+  const dot = document.createElement("span");
+
+  dot.style.left = Math.random() * 100 + "%";
+  dot.style.animationDuration = (3 + Math.random() * 5) + "s";
+  dot.style.animationDelay = Math.random() * 5 + "s";
+
+  const size = 4 + Math.random() * 7;
+  dot.style.width = size + "px";
+  dot.style.height = size + "px";
+
+  polkaRain.appendChild(dot);
+}
