@@ -6,6 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#d9efff">
   <title>A Little Something for Rein ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Pinyon+Script&family=Alex+Brush&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="./design.css">
 </head>
 
@@ -23,30 +28,27 @@
     </div>
 
     <section class="intro">
-      <p class="eyebrow">hello ganda snoopy got something for u</p>
-      <h1>wait wala pa to <span></span></h1>
-      <p class="subtitle">also ts</p>
+      <p class="eyebrow">Happy New Year Rein !!</p>
+      <h1 class="snoopy-heading">snoopy got something for u</h1>
     </section>
 
     <section class="envelope-scene">
 
-        <div class="snoopy" id="snoopy">
-      <img src="./images/snoopyhearty.png" alt="Snoopy holding heart">
-    </div>
+      <div class="snoopy" id="snoopy">
+        <img src="./images/snoopyhearty.png" alt="Snoopy holding heart">
+      </div>
 
-    <div class="snoopy snoopy-side">
-      <img src="./images/snoopylies.png" alt="Snoopy lying down">
-    </div>
+      <div class="snoopy snoopy-side">
+        <img src="./images/snoopylies.png" alt="Snoopy lying down">
+      </div>
 
-    <div class="snoopy snoopy-side-2">
-      <img src="./images/snoopygift.png" alt="Snoopy with gift">
-    </div>
+      <div class="snoopy snoopy-side-2">
+        <img src="./images/snoopygift.png" alt="Snoopy with gift">
+      </div>
 
-    
-    <div class="snoopy snoopy-side-3">
-      <img src="./images/snoopyhide.png" alt="Snoopy hiding">
-    </div>
-
+      <div class="snoopy snoopy-side-3">
+        <img src="./images/snoopyhide.png" alt="Snoopy hiding">
+      </div>
 
       <div class="woodstock" id="woodstock" aria-label="Woodstock">
         <span></span>
@@ -68,7 +70,7 @@
     </section>
 
     <p class="instruction" id="instruction">
-      tap the envelope to open it ♡
+      this letter for u only ♡
     </p>
 
     <p class="footer-note"></p>
@@ -76,31 +78,38 @@
   </main>
 
   <div class="letter-modal" id="letterModal" aria-hidden="true">
-    <div class="letter-card">
+    <div class="letter-card" role="dialog" aria-modal="true" aria-label="A letter for Rein">
+
+      <!-- SNOOPY LETTER TEMPLATE -->
+      <img
+        class="letter-paper"
+        src="./images/snoopletter.png"
+        alt=""
+      >
 
       <button class="close-letter" id="closeLetter" aria-label="Close letter">×</button>
 
-      <div class="letter-decoration">♡</div>
-      <p class="letter-date"></p>
-      <h2>Dear Rein,</h2>
+      <div class="letter-content">
+        <div class="letter-decoration">♡</div>
+        <p class="letter-date"></p>
+        <h2>Dear Rein,</h2>
 
-      <div class="letter-body" id="letterBody">
-        <p>ok wait</p>
+        <div class="letter-body" id="letterBody">
+          <p>ok wait</p>
 
-        <p>
-         wait
+          <p>wait</p>
 
-        <p></p>
-        <p></p>
-        <p></p>
+          <p></p>
+          <p></p>
 
-        <p class="letter-signature">
-          <br>
-          performative val
-        </p>
+          <p class="letter-signature">
+            <br>
+            performative val
+          </p>
+        </div>
+
+        <div class="letter-bottom"></div>
       </div>
-
-      <div class="letter-bottom"></div>
 
     </div>
   </div>
