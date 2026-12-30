@@ -66,7 +66,7 @@ document.addEventListener("keydown", (event) => {
 
 const polkaRain = document.getElementById("polkaRain");
 
-for (let i = 0; i < 35; i++) {
+for (let i = 0; i < 300; i++) {
   const dot = document.createElement("span");
 
   dot.style.left = Math.random() * 100 + "%";
