@@ -132,7 +132,7 @@ button {
 .snoopy-side-3 {
   width: 430px;
   height: 760px;
-  left: -520px;
+  left: -310px;
   bottom: -415px;
   animation: snoopy-gift-bob 4s ease-in-out infinite;
 }
@@ -721,12 +721,54 @@ button {
   display: block;
 }
 
+.minion-sleepy {
+  position: absolute;
+  top: 8px;
+  left: 150px;
+  width: 200px;
+  z-index: 10;
+  animation: minionFloat 3s ease-in-out infinite;
+}
+
+.minion-sleepy img {
+  width: 210px;
+  height: auto;
+  display: block;
+}
+
+.minions {
+  position: absolute;
+  top: 525px;
+  left: 90px;
+  width: 300px;
+  z-index: 10;
+  animation: minionFloat 3s ease-in-out infinite;
+}
+
+.minions img {
+  width: 475px;
+  height: auto;
+  display: block;
+}
+
+
+
+
 @keyframes sonnyFloat {
   0%, 100% {
     transform: translateY(0) rotate(180deg);
   }
   50% {
     transform: translateY(-10px) rotate(180deg);
+  }
+}
+
+@keyframes minionFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(10deg);
   }
 }
 
