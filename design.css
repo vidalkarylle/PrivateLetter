@@ -131,9 +131,9 @@ button {
 
 .snoopy-side-3 {
   width: 430px;
-  height: 560px;
+  height: 760px;
   left: -520px;
-  bottom: -345px;
+  bottom: -415px;
   animation: snoopy-gift-bob 4s ease-in-out infinite;
 }
 .snoopy img,
