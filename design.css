@@ -202,26 +202,34 @@ button {
   pointer-events: none;
 }
 
-.envelope:hover {
-  animation: envelopeShake 0.5s ease-in-out;
-  transform: translateY(-5px);
+.envelope {
+  animation: envelopeShake 2s ease-in-out infinite;
+  transform-origin: center center;
 }
 
 @keyframes envelopeShake {
-  0%, 100% {
-    transform: translateY(-5px) rotate(0deg);
+  0%, 70%, 100% {
+    transform: translateY(0) rotate(0deg);
   }
 
-  25% {
+  74% {
     transform: translateY(-5px) rotate(-4deg);
   }
 
-  50% {
+  78% {
     transform: translateY(-5px) rotate(4deg);
   }
 
-  75% {
+  82% {
     transform: translateY(-5px) rotate(-3deg);
+  }
+
+  86% {
+    transform: translateY(-5px) rotate(3deg);
+  }
+
+  90% {
+    transform: translateY(0) rotate(0deg);
   }
 }
 
