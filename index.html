@@ -33,6 +33,12 @@
   <img src="./images/pinkminion.png" alt="Sleepy Minion">
 </div>
 
+<div class="batman-snoopy">
+  <img src="./images/batsnoop.png" alt="Batman Snoopy">
+</div>
+
+
+<div id="tapHearts"></div>
 
 
 
@@ -40,24 +46,40 @@
 <body>
   <main class="page">
 
+<!-- FIRST INTRO: SECRET HEART -->
+<div class="intro-screen" id="introScreen">
+  <button class="enter-button" id="enterButton" aria-label="Continue">
+    ♡
+  </button>
+</div>
+
+<!-- SECOND INTRO: BATMAN -->
+
+<div class="batman-screen" id="batmanScreen">
+  <button class="batman-button" id="batmanButton" aria-label="Continue">
+    <img src="./images/bat.png" alt="Batman symbol">
+     <span class="batman-text">aight sorry na ganda, click ts na po hehehehe</span>
+  </button>
+</div>
+
     <div class="polka-rain" id="polkaRain"></div>
 
 <div class="sparkles">
   <span>✧</span>
   <span>✦</span>
-  <span>✧</span>
+  <span>❤⁠</span>
   <span>✦</span>
   <span>✧</span>
-  <span>✦</span>
+  <span>❤︎⁠</span>
   <span>✧</span>
   <span>✦</span>
-  <span>✧</span>
+  <span>☆</span>
   <span>✦</span>
   <span>✧</span>
+  <span>❤︎⁠</span>
+  <span>☆</span>
   <span>✦</span>
-  <span>✧</span>
-  <span>✦</span>
-  <span>✧</span>
+  <span>❤︎⁠</span>
 </div>
 
     <section class="intro">
@@ -85,14 +107,19 @@
 
 
 
-      <!-- CUSTOM PNG ENVELOPE -->
-      <button class="envelope" id="envelope" aria-label="Open your letter">
-        <img
-          src="./images/snoopvelope.png"
-          alt="Envelope"
-          class="envelope-img"
-        >
-      </button>
+   
+    <!-- CUSTOM PNG ENVELOPE -->
+    <button class="envelope" id="envelope" aria-label="Open your letter">
+
+      <img
+        src="./images/pinkvelope.png"
+        alt="Envelope"
+        class="envelope-img"
+      >
+
+     
+</button>
+
 
     </section>
 
@@ -106,6 +133,7 @@
 
   <!-- LETTER MODAL -->
   <div class="letter-modal" id="letterModal" aria-hidden="true">
+    <div class="confetti-container" id="confettiContainer"></div>
 
     <div class="letter-card" role="dialog" aria-modal="true" aria-label="A letter for Rein">
 
@@ -116,6 +144,13 @@
       >
 
       <button class="close-letter" id="closeLetter" aria-label="Close letter">×</button>
+
+       <!-- FOLDED LETTER -->
+    <button class="folded-letter" id="foldedLetter" aria-label="Unfold your letter">
+      <span class="folded-heart"></span>
+      <span class="folded-text">hehehe click ts sabi ni batman</span>
+      <span class="folded-hint"></span>
+    </button>
 
       <div class="letter-content">
 
@@ -138,19 +173,18 @@
           <p>thank you for everything rein, i genuinely appreciate everything you do. js know na grabe yung tuwa ko na u watched football js to understand me :(( that's so sweet, yk i rlly love football and when it comes to football im serious and u did that js bc u wanted to understand me. i've never really experienced ts before na someone will meet me halfway and reciprocate everything i do. it feels so surreal and nice, i am really happy na after everything i went through there's someone pala na will do things like this for me :))</p>
           <p>Happy New Year Rein !! let's celebrate and welcome 2027 together. i hope this year will be gentle, great, prosperous and will give us both the peace of mind that we deserve. lets all leave the bad shi behind and start fresh. im so glad we have each other and beyond grateful to start this year with you. js know that i will always be here for you, i'll see you soon !! :)) </p>
           <p></p>
-
-          <p class="letter-signature">
-            <br>
-            ur performative val ♡
-          </p>
-
-        </div>
+<div class="letter-signature" id="letterSignature">
+  <span class="signature-text">ur performative val</span>
+  <span class="signature-heart">♡</span>
+</div>
 
         <div class="letter-bottom"></div>
 
       </div>
     </div>
   </div>
+
+  
 
   <script src="./script.js"></script>
 
